@@ -7,7 +7,7 @@ A lightweight macOS menu bar utility that plays a shotgun sound effect in real t
 [![macOS](https://img.shields.io/badge/macOS-13.0+-black?style=flat&logo=apple)](https://www.apple.com/macos/)
 [![Swift](https://img.shields.io/badge/Swift-5.0+-F05138?style=flat&logo=swift)](https://swift.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Download App](https://img.shields.io/github/v/release/your-username/ShotgunKeyboard?label=Download%20App&logo=apple)](https://github.com/your-username/ShotgunKeyboard/releases/latest)
+[![Download App](https://img.shields.io/github/v/release/mohdshiblikhan/ShotgunKeyboard?label=Download%20App&logo=apple)](https://github.com/your-username/ShotgunKeyboard/releases/latest)
 
 ---
 
